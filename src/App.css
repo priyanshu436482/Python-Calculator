@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e1e, #121212);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 15px;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 380px;
+  background: #2c2c2c;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+.calculator h2 {
+  text-align: center;
+  color: #ffd43b;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.calculator input {
+  width: 100%;
+  padding: 18px;
+  font-size: 1.6rem;
+  border-radius: 12px;
+  border: none;
+  text-align: right;
+  margin-bottom: 15px;
+  background: black;
+  color: #00ff88;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 16px;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #3a3a3a;
+  color: white;
+  transition: 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button:hover {
+  background: #ffd43b;
+  color: black;
+}
+
+.equal {
+  grid-column: span 4;
+  background: #00c853;
+  font-weight: bold;
+}
+
+.clear {
+  background: #d32f2f;
+}
+
+.delete {
+  background: #f57c00;
+}
+
+/* 📱 Small Phones */
+@media (max-width: 400px) {
+  .calculator {
+    padding: 15px;
+  }
+
+  .calculator input {
+    font-size: 1.3rem;
+    padding: 14px;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 1rem;
+  }
+}
+
+/* 💻 Large Screens */
+@media (min-width: 768px) {
+  .calculator {
+    max-width: 420px;
+  }
+
+  .calculator input {
+    font-size: 1.8rem;
+  }
+
+  button {
+    font-size: 1.3rem;
+  }
+}
